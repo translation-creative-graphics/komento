@@ -6,6 +6,24 @@ import zipfile
 from datetime import date
 from pathlib import Path
 
+
+QQ_RE = re.compile(rb'\\*"?_QQ_\\*"?')
+BARE_QUOTE_RE = re.compile(rb'(?<!\\)"')
+LINE_RE = re.compile(rb'^(\s*[A-Za-z0-9_.\-]+\s*=\s*")(.*)("\s*\r?)$')
+
+
+def fix_quotes(data: bytes) -> bytes:
+    """Escape quotes inside values: Weblate writes them as "_QQ_", which Joomla 4+ no longer converts."""
+    out = []
+    for line in data.split(b'\n'):
+        m = LINE_RE.match(line)
+        if m:
+            value = QQ_RE.sub(rb'\\"', m.group(2))
+            value = BARE_QUOTE_RE.sub(rb'\\"', value)
+            line = m.group(1) + value + m.group(3)
+        out.append(line)
+    return b'\n'.join(out)
+
 DIST = Path('dist')
 DIST.mkdir(exist_ok=True)
 
@@ -83,9 +101,9 @@ for locale in locales:
     with zipfile.ZipFile(zip_path, 'w', zipfile.ZIP_DEFLATED) as zf:
         zf.writestr(manifest_name, manifest)
         for f in sorted(site_dir.iterdir()) if site_dir.exists() else []:
-            zf.write(f, f'language/{locale}/{f.name}')
+            zf.writestr(f'language/{locale}/{f.name}', fix_quotes(f.read_bytes()))
         for f in sorted(admin_dir.iterdir()) if admin_dir.exists() else []:
-            zf.write(f, f'administrator/language/{locale}/{f.name}')
+            zf.writestr(f'administrator/language/{locale}/{f.name}', fix_quotes(f.read_bytes()))
 
     print(f'Built {zip_path.name}  ({zip_path.stat().st_size:,} bytes)')
 
