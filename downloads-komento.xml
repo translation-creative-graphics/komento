@@ -6,7 +6,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_ar-SA.zip</download>
     <size>13870</size>
     <updated>2026-08-29 16:50:05</updated>
-    <progress>20</progress>
+    <progress>19</progress>
   </language>
   <language>
     <code>bg-BG</code>
@@ -14,7 +14,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_bg-BG.zip</download>
     <size>39024</size>
     <updated>2026-08-29 16:50:22</updated>
-    <progress>72</progress>
+    <progress>67</progress>
   </language>
   <language>
     <code>ca-ES</code>
@@ -22,7 +22,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_ca-ES.zip</download>
     <size>13038</size>
     <updated>2026-12-12 19:32:52</updated>
-    <progress>18</progress>
+    <progress>17</progress>
   </language>
   <language>
     <code>zh-CN</code>
@@ -30,7 +30,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_zh-CN.zip</download>
     <size>38376</size>
     <updated>2026-08-29 16:58:23</updated>
-    <progress>85</progress>
+    <progress>78</progress>
   </language>
   <language>
     <code>cs-CZ</code>
@@ -38,7 +38,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_cs-CZ.zip</download>
     <size>21347</size>
     <updated>2026-08-29 16:50:54</updated>
-    <progress>39</progress>
+    <progress>37</progress>
   </language>
   <language>
     <code>da-DK</code>
@@ -46,15 +46,15 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_da-DK.zip</download>
     <size>34333</size>
     <updated>2026-08-29 16:51:10</updated>
-    <progress>74</progress>
+    <progress>68</progress>
   </language>
   <language>
     <code>nl-NL</code>
     <name>Dutch</name>
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_nl-NL.zip</download>
-    <size>55799</size>
-    <updated>2026-08-29 16:55:15</updated>
-    <progress>100</progress>
+    <size>55798</size>
+    <updated>2026-12-26 16:22:26</updated>
+    <progress>93</progress>
   </language>
   <language>
     <code>et-EE</code>
@@ -62,7 +62,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_et-EE.zip</download>
     <size>18393</size>
     <updated>2026-08-29 16:52:31</updated>
-    <progress>40</progress>
+    <progress>38</progress>
   </language>
   <language>
     <code>fi-FI</code>
@@ -70,15 +70,15 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_fi-FI.zip</download>
     <size>12955</size>
     <updated>2026-08-29 16:53:00</updated>
-    <progress>19</progress>
+    <progress>18</progress>
   </language>
   <language>
     <code>fr-FR</code>
     <name>French</name>
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_fr-FR.zip</download>
     <size>53634</size>
-    <updated>2026-12-12 19:32:52</updated>
-    <progress>98</progress>
+    <updated>2026-12-26 16:22:21</updated>
+    <progress>91</progress>
   </language>
   <language>
     <code>de-DE</code>
@@ -86,7 +86,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_de-DE.zip</download>
     <size>28304</size>
     <updated>2026-10-29 09:31:03</updated>
-    <progress>45</progress>
+    <progress>43</progress>
   </language>
   <language>
     <code>el-GR</code>
@@ -94,7 +94,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_el-GR.zip</download>
     <size>23701</size>
     <updated>2026-12-12 19:32:52</updated>
-    <progress>35</progress>
+    <progress>33</progress>
   </language>
   <language>
     <code>hu-HU</code>
@@ -102,7 +102,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_hu-HU.zip</download>
     <size>13433</size>
     <updated>2026-08-29 16:53:45</updated>
-    <progress>19</progress>
+    <progress>18</progress>
   </language>
   <language>
     <code>it-IT</code>
@@ -110,7 +110,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_it-IT.zip</download>
     <size>44784</size>
     <updated>2026-12-12 19:32:52</updated>
-    <progress>80</progress>
+    <progress>74</progress>
   </language>
   <language>
     <code>nb-NO</code>
@@ -118,7 +118,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_nb-NO.zip</download>
     <size>12540</size>
     <updated>2026-08-29 16:54:52</updated>
-    <progress>19</progress>
+    <progress>18</progress>
   </language>
   <language>
     <code>fa-IR</code>
@@ -126,7 +126,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_fa-IR.zip</download>
     <size>50482</size>
     <updated>2026-08-29 16:52:47</updated>
-    <progress>98</progress>
+    <progress>91</progress>
   </language>
   <language>
     <code>pl-PL</code>
@@ -134,7 +134,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_pl-PL.zip</download>
     <size>20003</size>
     <updated>2026-08-29 16:55:32</updated>
-    <progress>34</progress>
+    <progress>32</progress>
   </language>
   <language>
     <code>pt-PT</code>
@@ -142,15 +142,15 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_pt-PT.zip</download>
     <size>32611</size>
     <updated>2026-08-29 16:56:06</updated>
-    <progress>65</progress>
+    <progress>60</progress>
   </language>
   <language>
     <code>pt-BR</code>
     <name>Portuguese (Brazil)</name>
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_pt-BR.zip</download>
     <size>46193</size>
-    <updated>2026-08-29 16:55:50</updated>
-    <progress>98</progress>
+    <updated>2026-12-26 16:22:23</updated>
+    <progress>91</progress>
   </language>
   <language>
     <code>ro-RO</code>
@@ -158,7 +158,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_ro-RO.zip</download>
     <size>8417</size>
     <updated>2026-07-29 16:30:17</updated>
-    <progress>18</progress>
+    <progress>17</progress>
   </language>
   <language>
     <code>ru-RU</code>
@@ -166,7 +166,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_ru-RU.zip</download>
     <size>54007</size>
     <updated>2026-08-29 16:56:22</updated>
-    <progress>92</progress>
+    <progress>85</progress>
   </language>
   <language>
     <code>sk-SK</code>
@@ -174,15 +174,15 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_sk-SK.zip</download>
     <size>19502</size>
     <updated>2026-08-29 16:56:38</updated>
-    <progress>36</progress>
+    <progress>34</progress>
   </language>
   <language>
     <code>es-ES</code>
     <name>Spanish</name>
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_es-ES.zip</download>
     <size>36442</size>
-    <updated>2026-12-12 19:32:52</updated>
-    <progress>72</progress>
+    <updated>2026-12-26 16:22:19</updated>
+    <progress>67</progress>
   </language>
   <language>
     <code>sv-SE</code>
@@ -190,7 +190,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_sv-SE.zip</download>
     <size>27350</size>
     <updated>2026-08-29 16:57:08</updated>
-    <progress>55</progress>
+    <progress>51</progress>
   </language>
   <language>
     <code>tr-TR</code>
@@ -198,7 +198,7 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_tr-TR.zip</download>
     <size>46984</size>
     <updated>2026-12-12 19:32:52</updated>
-    <progress>100</progress>
+    <progress>93</progress>
   </language>
   <language>
     <code>vi-VN</code>
@@ -206,6 +206,6 @@
     <download>https://github.com/translation-creative-graphics/komento/releases/download/latest/com_komento_vi-VN.zip</download>
     <size>13117</size>
     <updated>2026-08-29 16:58:05</updated>
-    <progress>18</progress>
+    <progress>17</progress>
   </language>
 </languages>
